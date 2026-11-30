@@ -117,7 +117,7 @@ criterion = "0.8.2"
 divan = "0.1.21"
 insta = { version = "1.49.0", features = ["yaml", "filters", "redactions"] }
 insta-cmd = "0.7"
-rstest = "0.28"
+rstest = "0.29"
 tempfile = "3"
 
 [lints.rust]
